@@ -239,6 +239,7 @@ def main():
    
     startup()
     while True:
+        print("\n")
         print("Users: badge B1 pin 1234 = nurse, badge B2 pin 9999 = technician")
         print("Drugs: morphine (drawer 1), insulin (drawer 2)")
         tick()

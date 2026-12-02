@@ -2,7 +2,7 @@
 
 import time
 
-T_RESP = 20 # seconds 
+T_RESP = 30 # seconds 
 
 # fault type 
 # "A" clears itself, "B" needs a technician
